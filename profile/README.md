@@ -83,3 +83,5 @@ HTPL is maintained by **Harshvardhan Chopra ([@hvcrealm](https://github.com/HVCr
 Copyright (c) 2026 Harshvardhan Chopra (@hvcrealm)
 
 HTPL is licensed under [MITNC-1.0](https://github.com/HTPLorg/htpl/blob/main/LICENSE).
+
+HTPL Studio is proprietary software under the [HTPL Studio License 1.0](https://github.com/HTPLorg/htpl-studio/blob/main/LICENSE). It is not open source and not source-available.
